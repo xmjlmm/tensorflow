@@ -1,0 +1,12 @@
+{
+  "project": "Actor-Critic 强化学习",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/AC强化学习.py",
+      "sha256": "fc2f39b781b95761801325a1d318572482eebbc472e7acbe7c66359bc4fc9647",
+      "source_sha256": "fc2f39b781b95761801325a1d318572482eebbc472e7acbe7c66359bc4fc9647"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

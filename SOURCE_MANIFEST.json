@@ -1,0 +1,32 @@
+{
+  "project": "激活函数与可视化实验",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/demo1.py",
+      "sha256": "6323e08393e2014b9d21dedcd2cb9345786965482ec647ce3a0e90e7415f3808",
+      "source_sha256": "6323e08393e2014b9d21dedcd2cb9345786965482ec647ce3a0e90e7415f3808"
+    },
+    {
+      "file": "project/demo3.py",
+      "sha256": "673b2063893630fa79ee5a11b204db108e75fab7c5a6e378f1c453fe8cdd9151",
+      "source_sha256": "673b2063893630fa79ee5a11b204db108e75fab7c5a6e378f1c453fe8cdd9151"
+    },
+    {
+      "file": "project/softsign.py",
+      "sha256": "d2df2b86319de55711c0ff16c946b9cc03b7363f1cca8a2fd9cea4004c5296b4",
+      "source_sha256": "d2df2b86319de55711c0ff16c946b9cc03b7363f1cca8a2fd9cea4004c5296b4"
+    },
+    {
+      "file": "project/test.py",
+      "sha256": "3ce8dbd95ac6d2228a02bc0cbcbe5b21c6878ed5c400a526672876c9444daa84",
+      "source_sha256": "3ce8dbd95ac6d2228a02bc0cbcbe5b21c6878ed5c400a526672876c9444daa84"
+    },
+    {
+      "file": "project/可视化.py",
+      "sha256": "d716de9e404378454b3ce363f40b786eb43662bde25ce52397d38af900061bb9",
+      "source_sha256": "d716de9e404378454b3ce363f40b786eb43662bde25ce52397d38af900061bb9"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

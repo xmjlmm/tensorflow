@@ -1,0 +1,17 @@
+{
+  "project": "股票 LSTM",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/stock_LSTM/stock_LSTM_app.py",
+      "sha256": "ee78df43d7e9c3a430c55679962db0406197f372ec90f9e0972e844b4a4841c5",
+      "source_sha256": "ee78df43d7e9c3a430c55679962db0406197f372ec90f9e0972e844b4a4841c5"
+    },
+    {
+      "file": "project/stock_LSTM/stock_LSTM_train.py",
+      "sha256": "18bbd8e3ae145c4d3b9a4bd46a02c04abe454c87a3184cccc8c3ae246c5ecd65",
+      "source_sha256": "18bbd8e3ae145c4d3b9a4bd46a02c04abe454c87a3184cccc8c3ae246c5ecd65"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

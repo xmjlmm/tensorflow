@@ -1,0 +1,12 @@
+{
+  "project": "Iris Keras",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/iris_keras.py",
+      "sha256": "c381fe79c6737837b6c81df9233cf7ea31c3b3f0e65a88af247d0b6623f613a0",
+      "source_sha256": "c381fe79c6737837b6c81df9233cf7ea31c3b3f0e65a88af247d0b6623f613a0"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

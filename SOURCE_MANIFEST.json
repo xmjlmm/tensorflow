@@ -1,0 +1,92 @@
+{
+  "project": "人脸年龄、性别与微笑多任务学习",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/BKNetStyle.py",
+      "sha256": "66f25ad2738c7bab12cb50e842d67cfc006d524c0c293bbffc44fa0c75a0c2a3",
+      "source_sha256": "66f25ad2738c7bab12cb50e842d67cfc006d524c0c293bbffc44fa0c75a0c2a3"
+    },
+    {
+      "file": "project/BKNetStyle2.py",
+      "sha256": "607eb8ffb2d134897cafdf098c28354a96184103e7fdfe05f540c8e5fec71ba1",
+      "source_sha256": "607eb8ffb2d134897cafdf098c28354a96184103e7fdfe05f540c8e5fec71ba1"
+    },
+    {
+      "file": "project/CNN2Head_input.py",
+      "sha256": "0c4aa6e33b5e4135b199c20f9e3bc6105eeabc0c25d911421d4176edff254555",
+      "source_sha256": "0c4aa6e33b5e4135b199c20f9e3bc6105eeabc0c25d911421d4176edff254555"
+    },
+    {
+      "file": "project/CNN2Head_input2.py",
+      "sha256": "e384d4079aa5095ec875bda63d4c91ca5a171313c0837a19711814f2d6342baf",
+      "source_sha256": "e384d4079aa5095ec875bda63d4c91ca5a171313c0837a19711814f2d6342baf"
+    },
+    {
+      "file": "project/CNN2Head_train.ipynb",
+      "sha256": "a640a1d1464f7a7a3eade3cbfd8920fbd446ae768c44954dcb386989727760bd",
+      "source_sha256": "9bc9d681b070c3e05cc5e73c41229d67faa6016a2b1f3e892a845f901e2a8498"
+    },
+    {
+      "file": "project/CNN2Head_train_101age.ipynb",
+      "sha256": "56e6b7ae9600c0ce9b0acd535c1d4685fa46ec2b75481a1f71dd06776f1cdd85",
+      "source_sha256": "767309e962b8f2d1be340a0dd80e17ad7f1d2f197854690775b8f7779f531cec"
+    },
+    {
+      "file": "project/const.py",
+      "sha256": "ca6a5c63ac2d62fe40c0651820f396598eaceff983ce84792454f2203b67cae2",
+      "source_sha256": "ca6a5c63ac2d62fe40c0651820f396598eaceff983ce84792454f2203b67cae2"
+    },
+    {
+      "file": "project/demo.py",
+      "sha256": "b1014f433858b531c1b0c7e133d41f5b08510eaf0fb50447c6a299d7af3bd875",
+      "source_sha256": "b1014f433858b531c1b0c7e133d41f5b08510eaf0fb50447c6a299d7af3bd875"
+    },
+    {
+      "file": "project/evaluate.ipynb",
+      "sha256": "c839033347d0c394c2f895f50da9bdbf345ac2a74b71e684a4ce94c2fbed5951",
+      "source_sha256": "6178fc4af802c36dbd5bce47a3f2df3107c30e765d7cf995effa303863506cef"
+    },
+    {
+      "file": "project/evaluate2.ipynb",
+      "sha256": "98fd3b7862546313896534a63df1a741c6f2792c11b583275b6a7aaa60f6db2a",
+      "source_sha256": "96ab7c55aaa89f9747fad3bc661f8f2bcc0fdd9ba87937bf36e1a1e7be20c8f4"
+    },
+    {
+      "file": "project/imdb-preprocess.ipynb",
+      "sha256": "c34ef7809e6720d6c8fefa689831232419182928830367a511930d35be98dfb8",
+      "source_sha256": "43389101f3f0068720c180166387d6b66acc5dc0be3b9f2b3653053cb15755fb"
+    },
+    {
+      "file": "project/LICENSE",
+      "sha256": "002c2696d92b5c8cf956c11072baa58eaf9f6ade995c031ea635c6a1ee342ad1",
+      "source_sha256": "002c2696d92b5c8cf956c11072baa58eaf9f6ade995c031ea635c6a1ee342ad1"
+    },
+    {
+      "file": "project/prepare-data.ipynb",
+      "sha256": "9f083aa9948a978ead92974fa5c3fbc449c27787a356713b828bc740395930a4",
+      "source_sha256": "e55789ea59dd8e673e4ccf90632802171729fd21343295534d3ca7fc14d40027"
+    },
+    {
+      "file": "project/prepare-data2.ipynb",
+      "sha256": "639a4b402c5c6582e179154314a6de4dc77c56ac6aa9f8f8c0b0e2def54fb641",
+      "source_sha256": "28af77446ff00442c0aba25e0eee9e25833563a5ba3b9fc65b97c32bfe83abec"
+    },
+    {
+      "file": "project/README.md",
+      "sha256": "b490e84265ab3e5b839a84249866cd9c626a63ffd609c144e46ce11d712728ed",
+      "source_sha256": "b490e84265ab3e5b839a84249866cd9c626a63ffd609c144e46ce11d712728ed"
+    },
+    {
+      "file": "project/test-101age.ipynb",
+      "sha256": "e704eefa838935206ddf3fb581c39aa8c0c0fa5f182b15029d82334cb87d783a",
+      "source_sha256": "f1f2388b7b2c481a1a97144759b87d4bf1b7e2f135a499111897fd044425aab2"
+    },
+    {
+      "file": "project/test.ipynb",
+      "sha256": "a51be884c8cf368c4fc9b1cbad9e8de558a6b47ee1666c37b9cd9dc1c20e7155",
+      "source_sha256": "e43173b909d31612786f545c01e4694711b2e14e8657369157eef1ceff57b2e7"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

@@ -1,0 +1,27 @@
+{
+  "project": "人脸识别 Keras",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/facerecognition_picture_app.py",
+      "sha256": "d677a1492373d0ae0f706c0ad730ffd4c74be9188d38d8dd18466e64b630eb31",
+      "source_sha256": "d677a1492373d0ae0f706c0ad730ffd4c74be9188d38d8dd18466e64b630eb31"
+    },
+    {
+      "file": "project/facerecongnition_keras_train.py",
+      "sha256": "2c80309d7880a0d11a269655a970cd21735c9255192eba6729ca4b5854d41d1c",
+      "source_sha256": "2c80309d7880a0d11a269655a970cd21735c9255192eba6729ca4b5854d41d1c"
+    },
+    {
+      "file": "project/load_face_dataset.py",
+      "sha256": "49253e2fbc830b17bb0f358115ff1adfd0017bef87e2f80b44b132a3d6d4a34e",
+      "source_sha256": "49253e2fbc830b17bb0f358115ff1adfd0017bef87e2f80b44b132a3d6d4a34e"
+    },
+    {
+      "file": "project/save_face_image.py",
+      "sha256": "4a651cdd463335f7067f77a094602f164112d2bb665c555ba38582f9da42a783",
+      "source_sha256": "4a651cdd463335f7067f77a094602f164112d2bb665c555ba38582f9da42a783"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

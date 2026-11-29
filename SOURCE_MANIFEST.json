@@ -1,0 +1,17 @@
+{
+  "project": "MNIST Keras",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/minist_keras/mnist_app.py",
+      "sha256": "6da4151363aa4ab8d858bb6e3f099426f044ca601b27ecfe37585133a9680f3c",
+      "source_sha256": "6da4151363aa4ab8d858bb6e3f099426f044ca601b27ecfe37585133a9680f3c"
+    },
+    {
+      "file": "project/minist_keras/mnist_train.py",
+      "sha256": "eefd4ec80924db7bf8f5e7c24c72b668a521b5b88204296aa8a9c82960cdfd11",
+      "source_sha256": "eefd4ec80924db7bf8f5e7c24c72b668a521b5b88204296aa8a9c82960cdfd11"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

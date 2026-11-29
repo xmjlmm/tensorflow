@@ -1,0 +1,22 @@
+{
+  "project": "机器学习实验六独立脚本",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/first.py",
+      "sha256": "25e2fbe7c7489c8e563bf63af0cc1dc3d9c391625a30b1b85812ae70b2cf3ae7",
+      "source_sha256": "25e2fbe7c7489c8e563bf63af0cc1dc3d9c391625a30b1b85812ae70b2cf3ae7"
+    },
+    {
+      "file": "project/second.py",
+      "sha256": "7a3deaf437a13a84d5402158f2f579743af2733f86897db43671c65ea2580950",
+      "source_sha256": "7a3deaf437a13a84d5402158f2f579743af2733f86897db43671c65ea2580950"
+    },
+    {
+      "file": "project/third.py",
+      "sha256": "9c02b337f2d5f1f0407e10de95faeaea4e3c6a56b24a9d2252cf8c01a6477a61",
+      "source_sha256": "9c02b337f2d5f1f0407e10de95faeaea4e3c6a56b24a9d2252cf8c01a6477a61"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

@@ -1,0 +1,437 @@
+{
+  "project": "TensorFlow MOOC 课程完整代码",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/class1/p13_backpropagation.py",
+      "sha256": "dfa461e7e4e06021acde283e7c1dcb9398b0557db4e7d3684cf490f36be52653",
+      "source_sha256": "dfa461e7e4e06021acde283e7c1dcb9398b0557db4e7d3684cf490f36be52653"
+    },
+    {
+      "file": "project/class1/p17_constant.py",
+      "sha256": "5fd031c17c3f3e2a166e4913a067fdc2267eac4689c6d7fb2498ee1a853695f1",
+      "source_sha256": "5fd031c17c3f3e2a166e4913a067fdc2267eac4689c6d7fb2498ee1a853695f1"
+    },
+    {
+      "file": "project/class1/p18_convert_to_tensor.py",
+      "sha256": "7647dc9184f825d0c913c63a622cdd51a16952264285c0d459d454f436f5936a",
+      "source_sha256": "7647dc9184f825d0c913c63a622cdd51a16952264285c0d459d454f436f5936a"
+    },
+    {
+      "file": "project/class1/p19_zeros_ones_fill.py",
+      "sha256": "268977711ea8d325deb0563dcc81ad55e422d85c891d1fe18fa97c5a20fb8917",
+      "source_sha256": "268977711ea8d325deb0563dcc81ad55e422d85c891d1fe18fa97c5a20fb8917"
+    },
+    {
+      "file": "project/class1/p21_random.normal.py",
+      "sha256": "35102375779e72b35b7c256d1c403fd1c01fa24e3a5b70d8a201a7b248fbf968",
+      "source_sha256": "35102375779e72b35b7c256d1c403fd1c01fa24e3a5b70d8a201a7b248fbf968"
+    },
+    {
+      "file": "project/class1/p22_random.uniform.py",
+      "sha256": "15b53661711e03ee5c99729c7f8d8ecedba50acce089884c0c38a5b9b496ef12",
+      "source_sha256": "15b53661711e03ee5c99729c7f8d8ecedba50acce089884c0c38a5b9b496ef12"
+    },
+    {
+      "file": "project/class1/p23_cast_reduce_minmax.py.py",
+      "sha256": "8d86e52aeb5122d55bf48e70641bd1cc0f8bc6722fd172fffe8ada3655be0090",
+      "source_sha256": "8d86e52aeb5122d55bf48e70641bd1cc0f8bc6722fd172fffe8ada3655be0090"
+    },
+    {
+      "file": "project/class1/p25_reduce_meansum.py",
+      "sha256": "bdac30d403f4183c415be96fd0fa215959dbb0839d1f844ebdd9730546fb9ba9",
+      "source_sha256": "bdac30d403f4183c415be96fd0fa215959dbb0839d1f844ebdd9730546fb9ba9"
+    },
+    {
+      "file": "project/class1/p29_add_subtract_multiply_divide.py",
+      "sha256": "149b3cca47c5c3c215aec1d7dab97799edaf44c76b8dfcfba2aa2179d414dbbe",
+      "source_sha256": "149b3cca47c5c3c215aec1d7dab97799edaf44c76b8dfcfba2aa2179d414dbbe"
+    },
+    {
+      "file": "project/class1/p30_square_pow_sqrt.py",
+      "sha256": "b4d8d092f1b9738cd7e2d9c092c988772bf3238fd00a8c58c250040c8bef8367",
+      "source_sha256": "b4d8d092f1b9738cd7e2d9c092c988772bf3238fd00a8c58c250040c8bef8367"
+    },
+    {
+      "file": "project/class1/p31_matmul.py",
+      "sha256": "d96defe5ba814b3b36996523ec1ce5447fb6fe40c0bca53dcada78dfe481a471",
+      "source_sha256": "d96defe5ba814b3b36996523ec1ce5447fb6fe40c0bca53dcada78dfe481a471"
+    },
+    {
+      "file": "project/class1/p33_from_tensor_slices.py",
+      "sha256": "1a1b160b394b945d1e022bbfc4f4f271a5b95d93f6178b88b263daae33c8b2c9",
+      "source_sha256": "1a1b160b394b945d1e022bbfc4f4f271a5b95d93f6178b88b263daae33c8b2c9"
+    },
+    {
+      "file": "project/class1/p34_GradientTape.py",
+      "sha256": "35c9728f642f61d0bfc5dc1b3e3ca8b48abbb2264f79b53298d03400e176ad02",
+      "source_sha256": "35c9728f642f61d0bfc5dc1b3e3ca8b48abbb2264f79b53298d03400e176ad02"
+    },
+    {
+      "file": "project/class1/p35_enumerate.py",
+      "sha256": "f9469c742271af820f33466c90da95dcb1399d9aaa3bbef9d8156b2d064fa071",
+      "source_sha256": "f9469c742271af820f33466c90da95dcb1399d9aaa3bbef9d8156b2d064fa071"
+    },
+    {
+      "file": "project/class1/p37_one_hot..py",
+      "sha256": "12617feed7e20921187052cb942ed4e4308e1779a9991037d836f0d237287bd5",
+      "source_sha256": "12617feed7e20921187052cb942ed4e4308e1779a9991037d836f0d237287bd5"
+    },
+    {
+      "file": "project/class1/p38_forward.py",
+      "sha256": "3f269ec4cd101778ae4734e26f07e89c674e5dd7b062735afc32b8a15f733009",
+      "source_sha256": "3f269ec4cd101778ae4734e26f07e89c674e5dd7b062735afc32b8a15f733009"
+    },
+    {
+      "file": "project/class1/p39_softmax.py",
+      "sha256": "e869ab5a4e98281e589207179c1a0d119063b232881744eb8c8648d0ef054be1",
+      "source_sha256": "e869ab5a4e98281e589207179c1a0d119063b232881744eb8c8648d0ef054be1"
+    },
+    {
+      "file": "project/class1/p40_assign_sub.py",
+      "sha256": "499939ede249604c705d449864ce3db5d2c6746bd54b2e527979f113dc474fea",
+      "source_sha256": "499939ede249604c705d449864ce3db5d2c6746bd54b2e527979f113dc474fea"
+    },
+    {
+      "file": "project/class1/p41_argmax.py",
+      "sha256": "b7e11342f48aae014f0d5c7e4f868169381abd480d7e03eba8eeed6264f1357e",
+      "source_sha256": "b7e11342f48aae014f0d5c7e4f868169381abd480d7e03eba8eeed6264f1357e"
+    },
+    {
+      "file": "project/class1/p43_datasets.load_iris.py",
+      "sha256": "6cf938d11b591a052f9973e45357f0b76e1a50e76f181bc7e7f6d874a33fee14",
+      "source_sha256": "6cf938d11b591a052f9973e45357f0b76e1a50e76f181bc7e7f6d874a33fee14"
+    },
+    {
+      "file": "project/class1/p45_iris.py",
+      "sha256": "927a8e47d19cce28512d0a59d9aa84effd5d5e37151731396b3bc185d5b891a4",
+      "source_sha256": "927a8e47d19cce28512d0a59d9aa84effd5d5e37151731396b3bc185d5b891a4"
+    },
+    {
+      "file": "project/class2/p10_backpropagation_decaylr.py",
+      "sha256": "ff9cf16b38e1fdad49ab51bbe9cf8f44350557e7d501bf1a6c5ed06c17d4678d",
+      "source_sha256": "ff9cf16b38e1fdad49ab51bbe9cf8f44350557e7d501bf1a6c5ed06c17d4678d"
+    },
+    {
+      "file": "project/class2/p19_mse.py",
+      "sha256": "534b85e96745004e40db7c2c722ebd9d6f289e7f57bc265b2a8b3b5dd0806282",
+      "source_sha256": "534b85e96745004e40db7c2c722ebd9d6f289e7f57bc265b2a8b3b5dd0806282"
+    },
+    {
+      "file": "project/class2/p20_custom.py",
+      "sha256": "6fbae57f7ee02cde8ea295a965088c17681149e333bfce9d1b462780577a1834",
+      "source_sha256": "6fbae57f7ee02cde8ea295a965088c17681149e333bfce9d1b462780577a1834"
+    },
+    {
+      "file": "project/class2/p22_ce.py",
+      "sha256": "fabb551532fb4ec1e5100330261904173d5fe379304a26ef32e464bd55cf2a20",
+      "source_sha256": "fabb551532fb4ec1e5100330261904173d5fe379304a26ef32e464bd55cf2a20"
+    },
+    {
+      "file": "project/class2/p23_softmaxce.py",
+      "sha256": "b16c989382b753f6b9c5daa56eec15cff4eabde54a52682c2c6c375c61b69026",
+      "source_sha256": "b16c989382b753f6b9c5daa56eec15cff4eabde54a52682c2c6c375c61b69026"
+    },
+    {
+      "file": "project/class2/p29_regularizationcontain.py",
+      "sha256": "d4e39c414713ae238aa69159d3dad65adbd3ff12c002c84c29524013fdc03fe9",
+      "source_sha256": "d4e39c414713ae238aa69159d3dad65adbd3ff12c002c84c29524013fdc03fe9"
+    },
+    {
+      "file": "project/class2/p29_regularizationfree.py",
+      "sha256": "a2177a43c958cc40db633658fd6350ca863595e4e1137f94a53b8a9bbf1b54cc",
+      "source_sha256": "a2177a43c958cc40db633658fd6350ca863595e4e1137f94a53b8a9bbf1b54cc"
+    },
+    {
+      "file": "project/class2/p32_sgd.py",
+      "sha256": "04d07e354545706a1f76cf9c89bb7e546b0a9e390f9471f0755f2af44e8649e5",
+      "source_sha256": "04d07e354545706a1f76cf9c89bb7e546b0a9e390f9471f0755f2af44e8649e5"
+    },
+    {
+      "file": "project/class2/p34_sgdm.py",
+      "sha256": "61569a1152863628906a7a6f2b4fb249f262ccdc0745cee4628f67e3cf1efb81",
+      "source_sha256": "61569a1152863628906a7a6f2b4fb249f262ccdc0745cee4628f67e3cf1efb81"
+    },
+    {
+      "file": "project/class2/p36_adagrad.py",
+      "sha256": "8bca6f18f1433b7dafc190e4abbad3611c61078d14d07e6d1049fc01f633a14c",
+      "source_sha256": "8bca6f18f1433b7dafc190e4abbad3611c61078d14d07e6d1049fc01f633a14c"
+    },
+    {
+      "file": "project/class2/p38_rmsprop.py",
+      "sha256": "2f32146294cb0fda022340d13ccfe1200f7af843960c029b1e8e99dc9f48593c",
+      "source_sha256": "2f32146294cb0fda022340d13ccfe1200f7af843960c029b1e8e99dc9f48593c"
+    },
+    {
+      "file": "project/class2/p40_adam.py",
+      "sha256": "533b934fa19114ac0cf6eb4c91bbb57375becce535c9d85087d76847c004e166",
+      "source_sha256": "533b934fa19114ac0cf6eb4c91bbb57375becce535c9d85087d76847c004e166"
+    },
+    {
+      "file": "project/class2/p4_where.py",
+      "sha256": "a6b42daa772d77a6b205c8b80b2e71730862ff4c75a98180d1488125131d68be",
+      "source_sha256": "a6b42daa772d77a6b205c8b80b2e71730862ff4c75a98180d1488125131d68be"
+    },
+    {
+      "file": "project/class2/p5_RandomState.py",
+      "sha256": "b8f45060436519f247bf26897b52877224634946ccd6e69375ec5f6572a229a6",
+      "source_sha256": "b8f45060436519f247bf26897b52877224634946ccd6e69375ec5f6572a229a6"
+    },
+    {
+      "file": "project/class2/p6_vstack.py",
+      "sha256": "e6cc7ff627499a06cc793ee6e1bfccd1c27e9366935f73c0cb6ec665cee735ce",
+      "source_sha256": "e6cc7ff627499a06cc793ee6e1bfccd1c27e9366935f73c0cb6ec665cee735ce"
+    },
+    {
+      "file": "project/class2/p7_mgrid.py",
+      "sha256": "9ff8de669e2f38b34687ffa30ff3c4dff7956cb7b2b87dda63943fdca6f97696",
+      "source_sha256": "9ff8de669e2f38b34687ffa30ff3c4dff7956cb7b2b87dda63943fdca6f97696"
+    },
+    {
+      "file": "project/class3/p11_iris_class.py",
+      "sha256": "846a324470f5775a18a752f01f53aaac8c4ffa2669d8431e82cc9fd9a44a4e37",
+      "source_sha256": "846a324470f5775a18a752f01f53aaac8c4ffa2669d8431e82cc9fd9a44a4e37"
+    },
+    {
+      "file": "project/class3/p13_mnist_datasets.py",
+      "sha256": "1a76079c6c34eb62fee8328cc34fb000b902fdeae90ac761572be36ddc7578f7",
+      "source_sha256": "1a76079c6c34eb62fee8328cc34fb000b902fdeae90ac761572be36ddc7578f7"
+    },
+    {
+      "file": "project/class3/p14_mnist_sequential.py",
+      "sha256": "e66ffca9c8a8a93322ccb6688a850df0b6b68e86bc67b7f9dee66ac9b92213b0",
+      "source_sha256": "e66ffca9c8a8a93322ccb6688a850df0b6b68e86bc67b7f9dee66ac9b92213b0"
+    },
+    {
+      "file": "project/class3/p15_mnist_class.py",
+      "sha256": "7e74bdc3b68c15a60175f687ecfb51e6f50922b6c2e1cca2815f67d64cdce8da",
+      "source_sha256": "7e74bdc3b68c15a60175f687ecfb51e6f50922b6c2e1cca2815f67d64cdce8da"
+    },
+    {
+      "file": "project/class3/p16_fashion_class.py",
+      "sha256": "2f5e5107103eab21b08eacddfefbe3182b8f01eeb570de95bd08bedc6dd397de",
+      "source_sha256": "2f5e5107103eab21b08eacddfefbe3182b8f01eeb570de95bd08bedc6dd397de"
+    },
+    {
+      "file": "project/class3/p16_fashion_sequential.py",
+      "sha256": "69746089b7e340d4aa78b52621900c939a7b75d4cec1498b59a488a7979313a4",
+      "source_sha256": "69746089b7e340d4aa78b52621900c939a7b75d4cec1498b59a488a7979313a4"
+    },
+    {
+      "file": "project/class3/p8_iris_sequential.py",
+      "sha256": "b364d0d1c9eda2ad3f37de243a217da863f1f6dfaa1c4206b2a72d1a70f4aac4",
+      "source_sha256": "b364d0d1c9eda2ad3f37de243a217da863f1f6dfaa1c4206b2a72d1a70f4aac4"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p11_show_augmented _images.py",
+      "sha256": "728257fcdb360bb2fef6ca5f991a2554d5314185445b798878aad1eed4d97cab",
+      "source_sha256": "728257fcdb360bb2fef6ca5f991a2554d5314185445b798878aad1eed4d97cab"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p13_fashion_train_ex2.py",
+      "sha256": "33402a53d5f813a44def034e98b5a31134bcac771f7ffa4b85dec2101c7caf27",
+      "source_sha256": "33402a53d5f813a44def034e98b5a31134bcac771f7ffa4b85dec2101c7caf27"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p16_fashion_train_ex3.py",
+      "sha256": "44cbfc43f410857f059c5b9a5a5d0cf67ca4f06139058112827244d346a9cd57",
+      "source_sha256": "44cbfc43f410857f059c5b9a5a5d0cf67ca4f06139058112827244d346a9cd57"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p19_fashion_train_ex4.py",
+      "sha256": "bb0412a65d859366b304814d8c5207fc537a3fe2925a4a5f149c9f6177b3171f",
+      "source_sha256": "bb0412a65d859366b304814d8c5207fc537a3fe2925a4a5f149c9f6177b3171f"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p23_fashion_train_ex5.py",
+      "sha256": "80b6a99323a0d69fa15d9cae932e09e7980e961c8ec44c83b6a7592932326963",
+      "source_sha256": "80b6a99323a0d69fa15d9cae932e09e7980e961c8ec44c83b6a7592932326963"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p27_fashion_app.py",
+      "sha256": "76be51656903748e4c8ef2c4da93f9740954b777291e3e807d0fe404a44456e4",
+      "source_sha256": "76be51656903748e4c8ef2c4da93f9740954b777291e3e807d0fe404a44456e4"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p27_fashion_app_ex.py",
+      "sha256": "729c3e9e60fdcfd08ba94ce65057e8a551c51414b929270e87463c6ef31a18b6",
+      "source_sha256": "729c3e9e60fdcfd08ba94ce65057e8a551c51414b929270e87463c6ef31a18b6"
+    },
+    {
+      "file": "project/class4/FASHION_FC/p4_fashion_train_baseline.py",
+      "sha256": "73f629b6c4b04622627984bb88f73c0d8eb46c496a1ecc474a3d47abae49433e",
+      "source_sha256": "73f629b6c4b04622627984bb88f73c0d8eb46c496a1ecc474a3d47abae49433e"
+    },
+    {
+      "file": "project/class4/FASHION_FC/P8_fashion_train_ex1.py",
+      "sha256": "94e5e1b9f486f2a05811042567d2617ceaf74a8832654012582206220d6d2f59",
+      "source_sha256": "94e5e1b9f486f2a05811042567d2617ceaf74a8832654012582206220d6d2f59"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p11_show_augmented _images.py",
+      "sha256": "1a0c04e0015caccbfb9c94d9625b13e06a52cf71b1be729c055b9094ca9f06a5",
+      "source_sha256": "1a0c04e0015caccbfb9c94d9625b13e06a52cf71b1be729c055b9094ca9f06a5"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p13_mnist_train_ex2.py",
+      "sha256": "4b977c147c669dc3024013a415328e1a65b6d4dc3bc7e7c541ce8853e4f83a23",
+      "source_sha256": "4b977c147c669dc3024013a415328e1a65b6d4dc3bc7e7c541ce8853e4f83a23"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p16_mnist_train_ex3.py",
+      "sha256": "bdb5a0d036c73439f2ab819c5182b24fc420e2052ed5be7f4a7e91c4ea75e627",
+      "source_sha256": "bdb5a0d036c73439f2ab819c5182b24fc420e2052ed5be7f4a7e91c4ea75e627"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p19_mnist_train_ex4.py",
+      "sha256": "04d1a1bea71296957f31f14adf9cec117086c12932671c138550633a6703772b",
+      "source_sha256": "04d1a1bea71296957f31f14adf9cec117086c12932671c138550633a6703772b"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p23_mnist_train_ex5.py",
+      "sha256": "98bc66a1d05f22c886a716b636df400e8c0971302e151f8788013283dd865fcd",
+      "source_sha256": "98bc66a1d05f22c886a716b636df400e8c0971302e151f8788013283dd865fcd"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p27_mnist_app.py",
+      "sha256": "9443eb4c94a3d947453929657ccdc00f22a6fbe77451aba2c39957b6b218c85f",
+      "source_sha256": "9443eb4c94a3d947453929657ccdc00f22a6fbe77451aba2c39957b6b218c85f"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p28_mnist_app.py",
+      "sha256": "64cf3236192d2ce2d0a20c5bae582672d7a0c0dbd955e3c68feac861da866fee",
+      "source_sha256": "64cf3236192d2ce2d0a20c5bae582672d7a0c0dbd955e3c68feac861da866fee"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p28_mnist_app_ex.py",
+      "sha256": "1f8228a328789befe8db2b64c155c891117e6b78798894738c79279950a94952",
+      "source_sha256": "1f8228a328789befe8db2b64c155c891117e6b78798894738c79279950a94952"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p4_mnist_train_baseline.py",
+      "sha256": "e66ffca9c8a8a93322ccb6688a850df0b6b68e86bc67b7f9dee66ac9b92213b0",
+      "source_sha256": "e66ffca9c8a8a93322ccb6688a850df0b6b68e86bc67b7f9dee66ac9b92213b0"
+    },
+    {
+      "file": "project/class4/MNIST_FC/p8_mnist_train_ex1.py",
+      "sha256": "5f5be028a0cf5befbf1a925ddfcc51e399fdcb48e35d002c31688bead67dcb30",
+      "source_sha256": "5f5be028a0cf5befbf1a925ddfcc51e399fdcb48e35d002c31688bead67dcb30"
+    },
+    {
+      "file": "project/class5/CIFAR10_CNN/p24_cifar10_datasets.py",
+      "sha256": "5a8098c400aba2f2780565e2ffa00ee8ae59b768b5bf5a49289904e0f3fcd253",
+      "source_sha256": "5a8098c400aba2f2780565e2ffa00ee8ae59b768b5bf5a49289904e0f3fcd253"
+    },
+    {
+      "file": "project/class5/CIFAR10_CNN/p27_cifar10_baseline.py",
+      "sha256": "732d0c47b59c66cf7b5ee9fd897cd190cd59fdb98fb8a6002f5a59b5c4d0e6d1",
+      "source_sha256": "732d0c47b59c66cf7b5ee9fd897cd190cd59fdb98fb8a6002f5a59b5c4d0e6d1"
+    },
+    {
+      "file": "project/class5/CIFAR10_CNN/P31_cifar10_lenet5.py",
+      "sha256": "1dcc1df2ad09c1c743e774ba5b0c5c2246d3e9da13fa45c4a20e3c1e3c52d5c5",
+      "source_sha256": "1dcc1df2ad09c1c743e774ba5b0c5c2246d3e9da13fa45c4a20e3c1e3c52d5c5"
+    },
+    {
+      "file": "project/class5/CIFAR10_CNN/p34_cifar10_alexnet8.py",
+      "sha256": "914caf49a25ddcf9ac6a30526ae14a8e4a796236a6467680d517dde82b92c727",
+      "source_sha256": "914caf49a25ddcf9ac6a30526ae14a8e4a796236a6467680d517dde82b92c727"
+    },
+    {
+      "file": "project/class5/CIFAR10_CNN/p36_cifar10_vgg16.py",
+      "sha256": "110bf561742680711350eac43ea2c2170dcf29b51e8506926b7e78bab95a2c94",
+      "source_sha256": "110bf561742680711350eac43ea2c2170dcf29b51e8506926b7e78bab95a2c94"
+    },
+    {
+      "file": "project/class5/CIFAR10_CNN/p40_cifar10_inception10.py",
+      "sha256": "db205d5647fec80db5563f77ad57c8da4309488f8f02e03a437d8db92ecdaee6",
+      "source_sha256": "db205d5647fec80db5563f77ad57c8da4309488f8f02e03a437d8db92ecdaee6"
+    },
+    {
+      "file": "project/class5/CIFAR10_CNN/p46_cifar10_resnet18.py",
+      "sha256": "e05b9e45e97cc7092b6a6f6c1049449c1525df2bbec22fb53b0f2bc094c19c2a",
+      "source_sha256": "e05b9e45e97cc7092b6a6f6c1049449c1525df2bbec22fb53b0f2bc094c19c2a"
+    },
+    {
+      "file": "project/class5/FASHION_CNN/p24_fashion_datasets.py",
+      "sha256": "fcc4fff6db927ae5097496a875aa76956934f0e12f29e91a038882e3894f0482",
+      "source_sha256": "fcc4fff6db927ae5097496a875aa76956934f0e12f29e91a038882e3894f0482"
+    },
+    {
+      "file": "project/class5/FASHION_CNN/p27_fashion_baseline.py",
+      "sha256": "d5c80a07730217dd0478ffddfa170fa47d32aaf2274907d6219be145d6574a2b",
+      "source_sha256": "d5c80a07730217dd0478ffddfa170fa47d32aaf2274907d6219be145d6574a2b"
+    },
+    {
+      "file": "project/class5/FASHION_CNN/P31_fashion_lenet5.py",
+      "sha256": "49d8c214cfdf49a4ba95bb1c9364d669bef28db734ea426de7414086f0252eb3",
+      "source_sha256": "49d8c214cfdf49a4ba95bb1c9364d669bef28db734ea426de7414086f0252eb3"
+    },
+    {
+      "file": "project/class5/FASHION_CNN/p34_fashion_alexnet8.py",
+      "sha256": "4d654e107fdd0ce7e4aeb448d13f383bde9e92436ba79f4bd7aa6aeced84dc8e",
+      "source_sha256": "4d654e107fdd0ce7e4aeb448d13f383bde9e92436ba79f4bd7aa6aeced84dc8e"
+    },
+    {
+      "file": "project/class5/FASHION_CNN/p36_fashion_vgg16.py",
+      "sha256": "06a573b53ffa7deb62a82df17f3a0844504804bc9e4139cd3876ea04d50b4a8e",
+      "source_sha256": "06a573b53ffa7deb62a82df17f3a0844504804bc9e4139cd3876ea04d50b4a8e"
+    },
+    {
+      "file": "project/class5/FASHION_CNN/p40_fashion_inception10.py",
+      "sha256": "b8f4ee96ab758d60546e08ea88ddf81580db10d8c837102f8b4d02083819dfc5",
+      "source_sha256": "b8f4ee96ab758d60546e08ea88ddf81580db10d8c837102f8b4d02083819dfc5"
+    },
+    {
+      "file": "project/class5/FASHION_CNN/p46_fashion_resnet18.py",
+      "sha256": "d57a07a824f55544a43c9a1c8a9eb59e759322f3efaeeb4e875fa4f5958804dd",
+      "source_sha256": "d57a07a824f55544a43c9a1c8a9eb59e759322f3efaeeb4e875fa4f5958804dd"
+    },
+    {
+      "file": "project/class6/p15_rnn_onehot_1pre1.py",
+      "sha256": "1ba6297c84d88e4e3d82caefd66cc2a723ec7d6e5c37088766dc13aea627ffbf",
+      "source_sha256": "1ba6297c84d88e4e3d82caefd66cc2a723ec7d6e5c37088766dc13aea627ffbf"
+    },
+    {
+      "file": "project/class6/p21_rnn_onehot_4pre1.py",
+      "sha256": "4756ad7ee50d27192037b9104cb43bb9f8209ec455dfc3fb4176b7e77c187f08",
+      "source_sha256": "4756ad7ee50d27192037b9104cb43bb9f8209ec455dfc3fb4176b7e77c187f08"
+    },
+    {
+      "file": "project/class6/p27_rnn_embedding_1pre1.py",
+      "sha256": "37564764feaae7081e125271a04dd856088375803aa41f383cc835685762aca9",
+      "source_sha256": "37564764feaae7081e125271a04dd856088375803aa41f383cc835685762aca9"
+    },
+    {
+      "file": "project/class6/p32_rnn_embedding_4pre1.py",
+      "sha256": "fe1309d7e7d1bedd0d3aeb4172b573a13efa153497456ecac4f14fbd9cc2b170",
+      "source_sha256": "fe1309d7e7d1bedd0d3aeb4172b573a13efa153497456ecac4f14fbd9cc2b170"
+    },
+    {
+      "file": "project/class6/p37_tushare.py",
+      "sha256": "c95ebf6193ce8e2309981d59338da3e050f5ae29fa1b04012146b1352ea4c367",
+      "source_sha256": "c95ebf6193ce8e2309981d59338da3e050f5ae29fa1b04012146b1352ea4c367"
+    },
+    {
+      "file": "project/class6/p38_rnn_stock.py",
+      "sha256": "e9f928498e329fb51559ef5967c5996c949bec300c954ae39af4b5e0fddb0077",
+      "source_sha256": "e9f928498e329fb51559ef5967c5996c949bec300c954ae39af4b5e0fddb0077"
+    },
+    {
+      "file": "project/class6/p47_LSTM_stock.py",
+      "sha256": "4600e060921a24fadd31333e3ec629d59f6a2782e98fbdb8ade48b18c5f69ab3",
+      "source_sha256": "4600e060921a24fadd31333e3ec629d59f6a2782e98fbdb8ade48b18c5f69ab3"
+    },
+    {
+      "file": "project/class6/p56_GRU_stock.py",
+      "sha256": "e7bbe48eb7a1a751a76afcf348539421692ce97687aa2fb24f8ada9981cde880",
+      "source_sha256": "e7bbe48eb7a1a751a76afcf348539421692ce97687aa2fb24f8ada9981cde880"
+    },
+    {
+      "file": "project/test.py",
+      "sha256": "07542b1280b96d515469bb0fc1745d472f95923a61c77b548f00eb726d1eeda8",
+      "source_sha256": "07542b1280b96d515469bb0fc1745d472f95923a61c77b548f00eb726d1eeda8"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

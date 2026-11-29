@@ -1,0 +1,17 @@
+{
+  "project": "多步 One-hot RNN",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/4pre1_onehot_rnn/4pre1_onehot_rnn_app.py",
+      "sha256": "9d681535bd78c8d00c3272ee15238792ca245f65de741578e287d5046db09cbb",
+      "source_sha256": "9d681535bd78c8d00c3272ee15238792ca245f65de741578e287d5046db09cbb"
+    },
+    {
+      "file": "project/4pre1_onehot_rnn/4pre1_onehot_rnn_train.py",
+      "sha256": "c031fd492c104b483ea0c4681f63d174c69dbbbd413769e2f545a6bbc9d8aed7",
+      "source_sha256": "c031fd492c104b483ea0c4681f63d174c69dbbbd413769e2f545a6bbc9d8aed7"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

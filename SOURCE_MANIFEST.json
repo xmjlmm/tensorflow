@@ -1,0 +1,12 @@
+{
+  "project": "PSO 优化 LSTM 独立版本",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/main2.py",
+      "sha256": "ff37d9b2f940ba2f97d624b578e47173db6118e8d37896ae3a9361069b0fb3ac",
+      "source_sha256": "ff37d9b2f940ba2f97d624b578e47173db6118e8d37896ae3a9361069b0fb3ac"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

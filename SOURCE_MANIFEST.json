@@ -1,0 +1,27 @@
+{
+  "project": "数学建模 LSTM、PSO 与遗传算法神经网络",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/2024校赛/多层LSTM.py",
+      "sha256": "ba4ccda7b2bbcd4d6140fc854109ba4da05719643dcb8d4258703b6d14c8a9b1",
+      "source_sha256": "ba4ccda7b2bbcd4d6140fc854109ba4da05719643dcb8d4258703b6d14c8a9b1"
+    },
+    {
+      "file": "project/模型/LSTM.py",
+      "sha256": "df4d849af42fd8dc25a4497cb644f9cad2cc2093af6b1e03b3c113975166d07d",
+      "source_sha256": "df4d849af42fd8dc25a4497cb644f9cad2cc2093af6b1e03b3c113975166d07d"
+    },
+    {
+      "file": "project/模型/基于PSO优化的LSTM.py",
+      "sha256": "dd37ffcffc9936ff6b51ca96f6d9d676f8e3bb3f3ea0599222bad5cabbb29e16",
+      "source_sha256": "dd37ffcffc9936ff6b51ca96f6d9d676f8e3bb3f3ea0599222bad5cabbb29e16"
+    },
+    {
+      "file": "project/模型/基于遗传算法优化的BP神经网络算法.py",
+      "sha256": "8cc9b2fcac5ad14f64845011a454c7234540512b40dd1f412f6fab11502cc2df",
+      "source_sha256": "8cc9b2fcac5ad14f64845011a454c7234540512b40dd1f412f6fab11502cc2df"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

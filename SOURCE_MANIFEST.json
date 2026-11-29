@@ -1,0 +1,17 @@
+{
+  "project": "CIFAR10 LeNet5",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/CIFAR10_Lenet5/cifar10_lenet5.py",
+      "sha256": "94277f349fac690898adb5ceb4263d5fe2fc342a5e39f36f88ac1ba8c152af00",
+      "source_sha256": "94277f349fac690898adb5ceb4263d5fe2fc342a5e39f36f88ac1ba8c152af00"
+    },
+    {
+      "file": "project/CIFAR10_Lenet5/cifar10_lenet5_app.py",
+      "sha256": "02467ec206479f09253be73a59478698188cbc6c4d505f65bc09a2fb50946292",
+      "source_sha256": "02467ec206479f09253be73a59478698188cbc6c4d505f65bc09a2fb50946292"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

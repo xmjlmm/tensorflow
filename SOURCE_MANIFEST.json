@@ -1,0 +1,12 @@
+{
+  "project": "Iris 原生 TensorFlow",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/iris_native.py",
+      "sha256": "cd7b0b03b81924f5c02423e3c55527b06654833a1f83adea4e82d30180cf61ab",
+      "source_sha256": "cd7b0b03b81924f5c02423e3c55527b06654833a1f83adea4e82d30180cf61ab"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

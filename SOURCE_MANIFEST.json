@@ -1,0 +1,17 @@
+{
+  "project": "Fashion CNN",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/Fashon_CNN/fashion_cnn_app.py",
+      "sha256": "4bfdff4e5602497bd8a39ae8233ff1f377805e5f5e7938c00188ae0106b93607",
+      "source_sha256": "4bfdff4e5602497bd8a39ae8233ff1f377805e5f5e7938c00188ae0106b93607"
+    },
+    {
+      "file": "project/Fashon_CNN/fashion_lenet5.py",
+      "sha256": "8c027bdc95c829d98b9a65f35d4dee260fa7a0b525e528bcc82e73a2ee03b7e8",
+      "source_sha256": "8c027bdc95c829d98b9a65f35d4dee260fa7a0b525e528bcc82e73a2ee03b7e8"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

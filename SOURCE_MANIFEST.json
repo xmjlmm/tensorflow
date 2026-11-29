@@ -1,0 +1,17 @@
+{
+  "project": "LSTM 预测系统",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/LSTM小实验3(飞机乘客预测).py",
+      "sha256": "f6c051c75be64228f8aab775bc202cc2539ab18490c7258b9016caa8d72134cd",
+      "source_sha256": "f6c051c75be64228f8aab775bc202cc2539ab18490c7258b9016caa8d72134cd"
+    },
+    {
+      "file": "project/LSTM小实验4.py",
+      "sha256": "f9173b6920be3d9d47e9a6c1eae4d0f04150ccf03a8dd0d568f418d9fad5162e",
+      "source_sha256": "f9173b6920be3d9d47e9a6c1eae4d0f04150ccf03a8dd0d568f418d9fad5162e"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

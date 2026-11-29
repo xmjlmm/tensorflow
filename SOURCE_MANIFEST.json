@@ -1,0 +1,17 @@
+{
+  "project": "手写数字识别与交互工具",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/手写数字识别.py",
+      "sha256": "36f5d264be167ca9df5b60bc58a5adfb0ff8f4f781865a134f31096f961ef797",
+      "source_sha256": "36f5d264be167ca9df5b60bc58a5adfb0ff8f4f781865a134f31096f961ef797"
+    },
+    {
+      "file": "project/手写模型.py",
+      "sha256": "02b93a36b6a92a7be2bf38c909e9618207a4e5381ce2da3f3555534472ae6d0a",
+      "source_sha256": "02b93a36b6a92a7be2bf38c909e9618207a4e5381ce2da3f3555534472ae6d0a"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

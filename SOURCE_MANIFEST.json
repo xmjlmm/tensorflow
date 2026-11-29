@@ -1,0 +1,52 @@
+{
+  "project": "Seq2Seq 聊天机器人",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/CONFIG.py",
+      "sha256": "70ef577f4655c0a8d487db873a3d92f0b3c7a1f1dbdefa98a1566f4860d408c6",
+      "source_sha256": "70ef577f4655c0a8d487db873a3d92f0b3c7a1f1dbdefa98a1566f4860d408c6"
+    },
+    {
+      "file": "project/DataProcessing.py",
+      "sha256": "5e74b029adbfddc2f61a4d88f3d6f27739efb9f210859b6b3ca4614b0dff307b",
+      "source_sha256": "5e74b029adbfddc2f61a4d88f3d6f27739efb9f210859b6b3ca4614b0dff307b"
+    },
+    {
+      "file": "project/main.py",
+      "sha256": "42d80db9898f2e1f40d82c6022fe27f8c9162f1af7ecd4c4abfdd769ef17cb30",
+      "source_sha256": "42d80db9898f2e1f40d82c6022fe27f8c9162f1af7ecd4c4abfdd769ef17cb30"
+    },
+    {
+      "file": "project/read_vector.py",
+      "sha256": "e32f188eecbe44a3adedc5f008212be9da8a35602cb75a6ee4488fc36b0f06ed",
+      "source_sha256": "e32f188eecbe44a3adedc5f008212be9da8a35602cb75a6ee4488fc36b0f06ed"
+    },
+    {
+      "file": "project/README.md",
+      "sha256": "b5d2b69922307f960f1b8aaec9b831b675fbcdd9a7d5f3d82ad94a3da796763a",
+      "source_sha256": "b5d2b69922307f960f1b8aaec9b831b675fbcdd9a7d5f3d82ad94a3da796763a"
+    },
+    {
+      "file": "project/requirements.txt",
+      "sha256": "860f0c7d1603c203d3e4b4053bd4b90b5c827a8619cf52a310dca593514359cc",
+      "source_sha256": "860f0c7d1603c203d3e4b4053bd4b90b5c827a8619cf52a310dca593514359cc"
+    },
+    {
+      "file": "project/RestfulAPI.py",
+      "sha256": "9ab7231c6a0c3f8315d5ddfd72248a126b980787eb1d1e5c11a66a1c7fb40621",
+      "source_sha256": "9ab7231c6a0c3f8315d5ddfd72248a126b980787eb1d1e5c11a66a1c7fb40621"
+    },
+    {
+      "file": "project/SequenceToSequence.py",
+      "sha256": "6026f918bd2b34bf598911f1a0aae7799668f3161fdab85302304ae75540ca2c",
+      "source_sha256": "6026f918bd2b34bf598911f1a0aae7799668f3161fdab85302304ae75540ca2c"
+    },
+    {
+      "file": "project/Train.py",
+      "sha256": "405565c03365676a7df04bce5eaeadc02ac2d2db7757de9dfa7f4223c77c561a",
+      "source_sha256": "405565c03365676a7df04bce5eaeadc02ac2d2db7757de9dfa7f4223c77c561a"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

@@ -1,0 +1,112 @@
+{
+  "project": "TensorFlow 基础与优化器练习",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/BP神经网络优化器/AdaGrad优化器.py",
+      "sha256": "9e0ef2155ad09198ec7131beeda62eb75f3a9f1090fb94a75fb4096a8dc9c196",
+      "source_sha256": "9e0ef2155ad09198ec7131beeda62eb75f3a9f1090fb94a75fb4096a8dc9c196"
+    },
+    {
+      "file": "project/BP神经网络优化器/adam优化器.py",
+      "sha256": "b14fed48012373784e1cdf790fba094d1cdfbe4f5f522619493ceaec454c6a1d",
+      "source_sha256": "b14fed48012373784e1cdf790fba094d1cdfbe4f5f522619493ceaec454c6a1d"
+    },
+    {
+      "file": "project/BP神经网络优化器/RMSPROP优化器.py",
+      "sha256": "9d637653485b740ffec2ac2d0f2f72066bfa8b13e4dfb3791df2530a2f574e08",
+      "source_sha256": "9d637653485b740ffec2ac2d0f2f72066bfa8b13e4dfb3791df2530a2f574e08"
+    },
+    {
+      "file": "project/BP神经网络优化器/SGDM优化器.py",
+      "sha256": "bb7c3971ec10dd0925a3e03ccc77ed5ea4347ff4e0d471e4902c880d3d56dd92",
+      "source_sha256": "bb7c3971ec10dd0925a3e03ccc77ed5ea4347ff4e0d471e4902c880d3d56dd92"
+    },
+    {
+      "file": "project/BP神经网络优化器/类封装MNIST数据集八股.py",
+      "sha256": "4cb1ad143d08d9b91165771d72707b944866b84764631eab067416f880c23c6f",
+      "source_sha256": "4cb1ad143d08d9b91165771d72707b944866b84764631eab067416f880c23c6f"
+    },
+    {
+      "file": "project/BP神经网络优化器/随机梯度下降SGD.py",
+      "sha256": "ec4d3dac8abf6998c37f9a94312011e254c9b6728cef50a873da909e730f0956",
+      "source_sha256": "ec4d3dac8abf6998c37f9a94312011e254c9b6728cef50a873da909e730f0956"
+    },
+    {
+      "file": "project/chap4/数据增强.py",
+      "sha256": "9e4250fac2e44fb345d3c3d17c5dbf3232428016e8d1e6872b3acfa2615ab4d3",
+      "source_sha256": "9e4250fac2e44fb345d3c3d17c5dbf3232428016e8d1e6872b3acfa2615ab4d3"
+    },
+    {
+      "file": "project/chap4/自制数据集.py",
+      "sha256": "064108f490538fdccd9559c70f6cedb899274aa3b988400788f05d74d85d29bc",
+      "source_sha256": "064108f490538fdccd9559c70f6cedb899274aa3b988400788f05d74d85d29bc"
+    },
+    {
+      "file": "project/fashion数据集八股.py",
+      "sha256": "c43049ddc95249e9b44c08d6a3901f712b6c0fbaa51de5c7e7d1ab318435eb0b",
+      "source_sha256": "c43049ddc95249e9b44c08d6a3901f712b6c0fbaa51de5c7e7d1ab318435eb0b"
+    },
+    {
+      "file": "project/MNIST数据集.py",
+      "sha256": "1a76079c6c34eb62fee8328cc34fb000b902fdeae90ac761572be36ddc7578f7",
+      "source_sha256": "1a76079c6c34eb62fee8328cc34fb000b902fdeae90ac761572be36ddc7578f7"
+    },
+    {
+      "file": "project/MNIST数据集八股.py",
+      "sha256": "1b57440382df29a3362c4044c19f3ee899e3f6997485033dac801cb477dd5b07",
+      "source_sha256": "1b57440382df29a3362c4044c19f3ee899e3f6997485033dac801cb477dd5b07"
+    },
+    {
+      "file": "project/README.md",
+      "sha256": "0bbb44183e69042db532a6034392718d2edb2ea50bd3891e2fc1b08d983e4c2b",
+      "source_sha256": "0bbb44183e69042db532a6034392718d2edb2ea50bd3891e2fc1b08d983e4c2b"
+    },
+    {
+      "file": "project/tensorflow入门.py",
+      "sha256": "1f80abb57a473fa70d1f70b9a0a261d5f3c72e036998def1cd92d6d16db03842",
+      "source_sha256": "1f80abb57a473fa70d1f70b9a0a261d5f3c72e036998def1cd92d6d16db03842"
+    },
+    {
+      "file": "project/test.py",
+      "sha256": "d7ed57614a70c4df07d30236768e2fcd57d77121c96a557202688be286b61818",
+      "source_sha256": "d7ed57614a70c4df07d30236768e2fcd57d77121c96a557202688be286b61818"
+    },
+    {
+      "file": "project/指数衰减学习率.py",
+      "sha256": "b76f554d55bc19d5b20d3fbf487ca52dbfc0f14dcc42785dbcfe4b5a0bfec3e2",
+      "source_sha256": "b76f554d55bc19d5b20d3fbf487ca52dbfc0f14dcc42785dbcfe4b5a0bfec3e2"
+    },
+    {
+      "file": "project/损失函数.py",
+      "sha256": "f54569b7bf933cf3a011252020524ecc795cf477c4cedd73c01cee0bf3426bf8",
+      "source_sha256": "f54569b7bf933cf3a011252020524ecc795cf477c4cedd73c01cee0bf3426bf8"
+    },
+    {
+      "file": "project/激活函数.py",
+      "sha256": "5906300d1fe4ea943b5ddadc96fc13482db819f23976b9efa30339c6b7ce85c6",
+      "source_sha256": "5906300d1fe4ea943b5ddadc96fc13482db819f23976b9efa30339c6b7ce85c6"
+    },
+    {
+      "file": "project/神经网络.py",
+      "sha256": "1123b52c6ced320e5fe9eaa6420fd268c61b647bc12a65cef3cdc2d66bbf60a3",
+      "source_sha256": "1123b52c6ced320e5fe9eaa6420fd268c61b647bc12a65cef3cdc2d66bbf60a3"
+    },
+    {
+      "file": "project/类封装网络八股sequential.py",
+      "sha256": "c15174bd1f23a4f8728cd410f4310e5ee96fd5a2098db9029442263a6bab87c3",
+      "source_sha256": "c15174bd1f23a4f8728cd410f4310e5ee96fd5a2098db9029442263a6bab87c3"
+    },
+    {
+      "file": "project/缓解过拟合，正则化.py",
+      "sha256": "242f2df15a78f1c9888b306947cd08f08efd7d5b3156c6b7be8666eecf3075e0",
+      "source_sha256": "242f2df15a78f1c9888b306947cd08f08efd7d5b3156c6b7be8666eecf3075e0"
+    },
+    {
+      "file": "project/网络八股sequential.py",
+      "sha256": "b364d0d1c9eda2ad3f37de243a217da863f1f6dfaa1c4206b2a72d1a70f4aac4",
+      "source_sha256": "b364d0d1c9eda2ad3f37de243a217da863f1f6dfaa1c4206b2a72d1a70f4aac4"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}

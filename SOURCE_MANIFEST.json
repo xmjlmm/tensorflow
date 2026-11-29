@@ -1,0 +1,57 @@
+{
+  "project": "计算机科学课程实验个人版本",
+  "import_date": "2026-11-29",
+  "files": [
+    {
+      "file": "project/实验七/color.py",
+      "sha256": "0485e91c90006e5173aeb1e921f8b531621df3196d22708678a625efd94a4f47",
+      "source_sha256": "0485e91c90006e5173aeb1e921f8b531621df3196d22708678a625efd94a4f47"
+    },
+    {
+      "file": "project/实验三/iris.py",
+      "sha256": "ad0f59f2df1b744653045ad592a5cc462183cbc59faf482e5d9f7d8638dea3ed",
+      "source_sha256": "ad0f59f2df1b744653045ad592a5cc462183cbc59faf482e5d9f7d8638dea3ed"
+    },
+    {
+      "file": "project/实验九/hotrun.py",
+      "sha256": "0fc6cd41f99321961feb017510687d32ffa8046d0930e56e5b5513227451568e",
+      "source_sha256": "0fc6cd41f99321961feb017510687d32ffa8046d0930e56e5b5513227451568e"
+    },
+    {
+      "file": "project/实验二/iris.py",
+      "sha256": "0493c80db646469f10e2154d898fa261dcffbfb37f0e47e4e36b839b76a3808e",
+      "source_sha256": "0493c80db646469f10e2154d898fa261dcffbfb37f0e47e4e36b839b76a3808e"
+    },
+    {
+      "file": "project/实验五/minist.py",
+      "sha256": "69d72337490a258046ab513ff58b1740cc32e063df5f24293ec79fd23639af0f",
+      "source_sha256": "69d72337490a258046ab513ff58b1740cc32e063df5f24293ec79fd23639af0f"
+    },
+    {
+      "file": "project/实验八/new_onehot_run_train.py",
+      "sha256": "5ff6c3dcbe206863708559b7fb51cd88bd9c78267ea7f2d9ce9e6d3edbe08cac",
+      "source_sha256": "5ff6c3dcbe206863708559b7fb51cd88bd9c78267ea7f2d9ce9e6d3edbe08cac"
+    },
+    {
+      "file": "project/实验八/onehot_run_train.py",
+      "sha256": "e9edc1900ad4182ba1f24b892b47de9448171bed7386f3f5fd7326248ef7e5f5",
+      "source_sha256": "e9edc1900ad4182ba1f24b892b47de9448171bed7386f3f5fd7326248ef7e5f5"
+    },
+    {
+      "file": "project/实验六/fashion.py",
+      "sha256": "e3fe047b8b1937cc11f92244fd8843e38d66998e4af2b5dbae0d96fdfe8dcdfb",
+      "source_sha256": "e3fe047b8b1937cc11f92244fd8843e38d66998e4af2b5dbae0d96fdfe8dcdfb"
+    },
+    {
+      "file": "project/实验六/gaijin_fashion.py",
+      "sha256": "2e87011b602c97a655beeb79ccf1312324f8833784df8e7ff1f66ac14a71fb9f",
+      "source_sha256": "2e87011b602c97a655beeb79ccf1312324f8833784df8e7ff1f66ac14a71fb9f"
+    },
+    {
+      "file": "project/实验四/minist.py",
+      "sha256": "b5cf94004e6f2ce5b6402213dc0f032ebd2f740d4d2297def2656a04c2b33869",
+      "source_sha256": "b5cf94004e6f2ce5b6402213dc0f032ebd2f740d4d2297def2656a04c2b33869"
+    }
+  ],
+  "notebooks": "Outputs, execution counts, attachments and transient metadata removed from publication copies."
+}
